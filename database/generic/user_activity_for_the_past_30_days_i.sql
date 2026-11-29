@@ -3,7 +3,7 @@
 -- Language: SQL (generic)
 -- Link: https://leetcode.com/problems/user-activity-for-the-past-30-days-i/
 -- Synced by: LinkCode
--- Date: 2026. 11. 29. 오후 11:10:47
+-- Date: 2026. 11. 29. 오후 11:11:30
 -- ======================================
 
 
